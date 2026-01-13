@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Donos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.24.0/dist/sweetalert2.all.min.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/sweetalert2@11.24.0/dist/sweetalert2.min.css"
+    />
+  </head>
+  <body class="bg-teal-50 text-gray-700 font-[Poppins]">
+    <div class="flex min-h-screen">
+     
+      <aside class="w-60 bg-teal-100 p-6 flex flex-col gap-6 shadow-md">
+        <h1 class="text-2xl font-semibold text-gray-800 mb-6">🐾 PETZ</h1>
+        <nav class="flex flex-col gap-4">
+          <a
+            href="pets.html"
+            class="flex items-center gap-2 text-gray-800 hover:text-teal-700 font-medium"
+          >
+            🐕 <span>Pets</span>
+          </a>
+          <a
+            href="vacinas.html"
+            class="flex items-center gap-2 text-gray-800 hover:text-teal-700 font-medium"
+          >
+            💉 <span>Vacinas</span>
+          </a>
+          <a
+            href="vacinacao.html"
+            class="flex items-center gap-2 text-gray-800 hover:text-teal-700 font-medium"
+          >
+            📅 <span>Vacinação</span>
+          </a>
+        </nav>
+        <a
+          class="bg-red-400 hover:bg-red-500 text-white px-5 py-2 rounded-lg text-center w-20"
+          href="menuPETZ.html"
+          >Voltar</a
+        >
+      </aside>
+
+      <main class="flex-1 p-10">
+        <div class="flex justify-between items-center mb-8">
+          <h2 class="text-3xl font-semibold">Cadastro de Donos</h2>
+        </div>
+
+   
+        <form
+          class="bg-white rounded-2xl shadow p-6 grid grid-cols-2 gap-4 mb-8"
+          id="formDonos"
+        >
+          <div>
+            <label class="block text-sm font-semibold mb-1">Nome do dono</label>
+            <input
+              type="text"
+              placeholder="Insira seu nome"
+              class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:outline-teal-500"
+              id="nomeDono"
+              name="nomeDono"
+            />
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold mb-1">Telefone</label>
+            <input
+              type="text"
+              placeholder="(99) 9999-9999"
+              class="w-full border border-gray-300 rounded-lg px-3 py-2"
+              id="telefone"
+              name="telefone"
+            />
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold mb-1">Email</label>
+            <input
+              type="email"
+              placeholder="Digite seu melhor email"
+              class="w-full border border-gray-300 rounded-lg px-3 py-2"
+              id="email"
+              name="email"
+            />
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold mb-1">Endereço</label>
+            <input
+              type="text"
+              placeholder="Rua Acélio Barão, 198"
+              class="w-full border border-gray-300 rounded-lg px-3 py-2"
+              id="endereco"
+              name="endereco"
+            />
+          </div>
+
+          <div class="col-span-2 flex gap-4 mt-4">
+            <button
+              class="bg-teal-500 hover:bg-teal-600 text-white px-5 py-2 rounded-lg"
+              type="submit"
+              id="btnSalvar"
+            >
+              Salvar
+            </button>
+          </div>
+        </form>
+
+   
+        <div class="">
+          <table class="w-full bg-white rounded-2xl shadow overflow-hidden">
+            <thead class="bg-teal-200 text-gray-700">
+              <tr>
+                <th class="border p-2 p-3 text-center">Nome</th>
+                <th class="border p-2 p-3 text-center">Email</th>
+                <th class="border p-2 p-3 text-center">Telefone</th>
+                <th class="border p-2 p-3 text-center">Endereço</th>
+                <th class="border p-2 p-3 text-center">Ações</th>
+              </tr>
+            </thead>
+            <tbody id="tabelaDono"></tbody>
+          </table>
+        </div>
+      </main>
+    </div>
+
+    <script src="js/mainDono.js" type="module"></script>
+  </body>
+</html>

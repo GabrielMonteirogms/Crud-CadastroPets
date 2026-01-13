@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PETZ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.24.0/dist/sweetalert2.all.min.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11.24.0/dist/sweetalert2.min.css">
+  </head>
+
+  <body class="bg-teal-50 font-['Poppins'] text-gray-700">
+    <div class="flex min-h-screen">
+
+     
+      <aside class="w-60 bg-teal-100 p-6 flex flex-col gap-6 shadow-md">
+        <h1 class="text-2xl font-semibold text-gray-800 mb-6">🐾 PETZ</h1>
+
+        <nav class="flex flex-col gap-4">
+          <a href="donos.html" class="flex items-center gap-2 text-gray-800 hover:text-teal-700 font-medium">
+            👤 <span>Donos</span>
+          </a>
+          <a href="vacinas.html" class="flex items-center gap-2 text-gray-800 hover:text-teal-700 font-medium">
+            💉 <span>Vacinas</span>
+          </a>
+          <a href="vacinacao.html" class="flex items-center gap-2 text-gray-800 hover:text-teal-700 font-medium">
+            📅 <span>Vacinação</span>
+          </a>
+        </nav>
+
+        <a class="bg-red-400 hover:bg-red-500 text-white px-5 py-2 rounded-lg text-center w-20"
+           href="menuPETZ.html">Voltar</a>
+      </aside>
+
+      
+      <main class="flex-1 p-10">
+
+        <div class="flex justify-between items-center mb-8">
+          <h2 class="text-3xl font-semibold">Cadastro de Pets</h2>
+        </div>
+
+        <form id="formPets" class="bg-white rounded-2xl shadow p-6 grid grid-cols-2 gap-4 mb-8">
+
+          <div>
+            <label class="block text-sm font-semibold mb-1">Nome do pet</label>
+            <input type="text" id="nomePet" class="w-full border border-gray-300 rounded-lg px-3 py-2">
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold mb-1">Espécie</label>
+            <select id="especiePet" class="w-full border border-gray-300 rounded-lg px-3 py-2">
+              <option value="Cachorro">Cachorro</option>
+              <option value="Gato">Gato</option>
+              <option value="Pássaro">Pássaro</option>
+            </select>
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold mb-1">Raça</label>
+            <input type="text" id="racaPet" class="w-full border border-gray-300 rounded-lg px-3 py-2">
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold mb-1">Sexo</label>
+            <div class="flex gap-4">
+              <label><input type="radio" name="sexo" value="M"> M</label>
+              <label><input type="radio" name="sexo" value="F"> F</label>
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold mb-1">Data de nascimento</label>
+            <input type="date" id="dataNascPet" class="w-full border border-gray-300 rounded-lg px-3 py-2">
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold mb-1">Dono</label>
+            <select id="donoPet" class="w-full border border-gray-300 rounded-lg px-3 py-2">
+              <option value="">Selecione o dono...</option>
+            </select>
+          </div>
+
+         
+          <div class="col-span-2 flex gap-4 mt-4">
+            <button type="submit" id="BtnSalvar" 
+                    class="bg-teal-500 hover:bg-teal-600 text-white px-5 py-2 rounded-lg">
+              Salvar
+            </button>
+
+            
+          </div>
+
+        </form>
+
+        
+        <table class="w-full bg-white rounded-2xl shadow overflow-hidden">
+          <thead class="bg-teal-100 text-gray-700">
+            <tr>
+              <th class="p-3 text-left">Nome</th>
+              <th class="p-3 text-left">Espécie</th>
+              <th class="p-3 text-left">Raça</th>
+              <th class="p-3 text-left">Dono</th>
+              <th class="p-3 text-center">Ações</th>
+            </tr>
+          </thead>
+          <tbody id="tabelaPets"></tbody>
+        </table>
+
+      </main>
+    </div>
+
+    <script src="js/mainPets.js" type="module"></script>
+  </body>
+</html>

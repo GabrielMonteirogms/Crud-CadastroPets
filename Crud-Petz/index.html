@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PETZ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.24.0/dist/sweetalert2.all.min.js"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/sweetalert2@11.24.0/dist/sweetalert2.min.css"
+    />
+
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+
+  <body class="bg-teal-100 h-screen flex flex-col font-['Poppins']">
+
+    <div class="min-h-screen flex items-center justify-center bg-gradient-to-br from-cyan-200 to-teal-200">
+      <div class="w-full max-w-lg bg-white rounded-xl shadow-xl overflow-hidden">
+
+        <div
+          class="h-40 bg-cover bg-center relative
+          bg-[url('https://www.uniftc.edu.br/wp-content/uploads/2022/07/medicina-veterinaria-scaled-1920x990.jpg')]
+          flex items-center justify-center 
+          after:content-[''] after:absolute after:inset-0 after:bg-teal-900 after:opacity-60"
+        >
+          <h1 class="text-white text-3xl font-bold relative z-10 tracking-wide drop-shadow-md">
+            LOGIN PETZ
+          </h1>
+        </div>
+
+        <form class="p-8 space-y-8" id="formLogin">
+
+          <div class="grid grid-cols-1 md:grid-cols-[100px_1fr] items-center gap-4">
+            <label for="email" class="text-gray-700 text-sm md:text-right font-medium">Email</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="Digite seu email"
+              class="w-full py-2 border-b border-cyan-300 focus:outline-none focus:border-cyan-600 placeholder-gray-400 transition"
+            />
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-[100px_1fr] items-center gap-4">
+            <label for="password" class="text-gray-700 text-sm md:text-right font-medium">Password</label>
+            <input
+              type="password"
+              id="password"
+              placeholder="Digite sua senha"
+              class="w-full py-2 border-b border-cyan-300 focus:outline-none focus:border-cyan-600 placeholder-gray-400 transition"
+            />
+          </div>
+
+          <div class="pt-4 flex justify-center">
+            <button
+              type="submit"
+              class="bg-cyan-600 hover:bg-teal-700 text-white font-semibold py-2 px-10 rounded-full shadow-md hover:shadow-lg transition-all"
+              id="btnLogin"
+            >
+              Acessar
+            </button>
+          </div>
+
+          <div class="block text-center mt-2 text-sm font-medium">
+            <a
+              href="cadastro.html"
+              class="text-gray-600 hover:text-cyan-700 transition"
+            >
+              Criar cadastro
+            </a>
+          </div>
+
+        </form>
+      </div>
+    </div>
+
+    <script src="js/mainLogin.js" type="module"></script>
+
+  </body>
+</html>

@@ -1,0 +1,3 @@
+export const SUPABASE_URL = "https://zyiuzguitlvxcxtxrpoo.supabase.co"
+export const API_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Inp5aXV6Z3VpdGx2eGN4dHhycG9vIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjI0NjMwNDgsImV4cCI6MjA3ODAzOTA0OH0.WLP6lGe4vROWnXSl12lIEONfb98LRXF1GkSUMWKOy18"
+

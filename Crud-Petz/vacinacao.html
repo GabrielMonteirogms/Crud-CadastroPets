@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vacinação</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.24.0/dist/sweetalert2.all.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11.24.0/dist/sweetalert2.min.css" />
+</head>
+
+<body class="bg-teal-50 font-['Poppins'] text-gray-700">
+  <div class="flex min-h-screen">
+
+ 
+    <aside class="w-60 bg-teal-100 p-6 flex flex-col gap-6 shadow-md">
+      <h1 class="text-2xl font-semibold text-gray-800 mb-6">🐾 PETZ</h1>
+
+      <nav class="flex flex-col gap-4">
+        <a href="pets.html" class="flex items-center gap-2 text-gray-800 hover:text-teal-700 font-medium">
+          🐕 <span>Pets</span>
+        </a>
+        <a href="vacinas.html" class="flex items-center gap-2 text-gray-800 hover:text-teal-700 font-medium">
+          💉 <span>Vacinas</span>
+        </a>
+        <a href="donos.html" class="flex items-center gap-2 text-gray-800 hover:text-teal-700 font-medium">
+          👤 <span>Donos</span>
+        </a>
+      </nav>
+
+      <a class="bg-red-400 hover:bg-red-500 text-white px-5 py-2 rounded-lg text-center w-20" href="menuPETZ.html">Voltar</a>
+    </aside>
+
+    <main class="flex-1 p-8">
+
+      
+
+      <div class="bg-white rounded-xl shadow p-6 mb-8">
+        <h2 class="text-xl font-semibold mb-4 text-gray-700">Aplicação de vacinas</h2>
+
+        <form id="formVacinacao" class="bg-white rounded-2xl shadow p-6 mb-8">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+            <div>
+              <label class="block text-sm font-medium text-gray-600 mb-1">Pet</label>
+              <select class="w-full border border-gray-300 rounded-lg p-3 text-lg" id="petVacinacao"></select>
+            </div>
+
+            <div>
+              <label class="block text-sm font-medium text-gray-600 mb-1">Tipo de Vacina</label>
+              <select class="w-full border border-gray-300 rounded-lg p-3 text-lg" id="vacinaVacinacao"></select>
+            </div>
+
+            <div>
+              <label class="block text-sm font-medium text-gray-600 mb-1">Data</label>
+              <input type="date" class="w-full border border-gray-300 rounded-lg p-3 text-lg" id="dataAplicacao">
+            </div>
+
+            <div class="md:col-span-3 flex justify-start">
+              <button class="bg-blue-600 text-white font-semibold px-6 py-3 rounded-lg hover:bg-blue-700" type="submit">
+                Aplicar
+              </button>
+            </div>
+
+          </div>
+        </form>
+
+      </div>
+
+      <div>
+        <table class="w-full bg-white rounded-2xl shadow overflow-hidden">
+          <thead class="bg-teal-200 text-gray-700">
+            <tr>
+              <th class="border p-3 text-center">Pet</th>
+              <th class="border p-3 text-center">Vacina</th>
+              <th class="border p-3 text-center">Data da Aplicação</th>
+              <th class="p-3 text-center">Ações</th>
+            </tr>
+          </thead>
+
+          <tbody id="tabelaVacinacoes"></tbody>
+        </table>
+      </div>
+
+    </main>
+  </div>
+
+  <script src="js/mainVacinacoes.js" type="module"></script>
+</body>
+
+</html>
